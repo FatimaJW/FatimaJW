@@ -6,7 +6,7 @@ Currently seeking a 2027/2028 industrial placement/internship in technology.
 - Studying Computing (BSc) at the University of Greenwich, 2nd year
 - Learning: python, web development, databases, java
 - Interested in: web design/development, data Analytics, software development and AI.
-- Contact: Timajawad19@outlook.com
+- Contact: Timaj3327@gmail.com
 
 ## What i've done:
 - Built a [Jukebox Simulator](https://github.com/FatimaJW/Jukebox-Simulator) in Python (Tkinter GUI, classes, pytest tests).
